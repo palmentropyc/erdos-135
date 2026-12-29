@@ -1,0 +1,16 @@
+=== 1. Collinear witnesses (Theorem 2) ===
+  Small cases n=1..5: OK (distances 0, 1, 2, 5, 8)
+  2-adic alternating bisection on R: exact C(n,4) OK for n=6..16, distance counts & v2 OK for n=6..40
+  Alternative integer doubling sequence on R: exact C(n,4) OK for n=6..16
+=== 2. Concyclic witnesses (Theorems 3, 4, 5) ===
+  Small cases n=1..8: OK (distances 0, 1, 1, 5, 8, 11, 14, 21)
+  Fano extremizers A_7^(1), A_7^(2) mod 29: both valid (14 dists), non-isometric (gaps differ)
+  2-adic alternating bisection on S^1: exact C(n,4) OK for n=9..16, distance counts & v2 OK for n=9..40
+=== 3. Exact algebraic proof certificates (n=7 and n=8) ===
+  Fano polynomial identity Q(S)*(S^3+S-2) = (S-1)(S-7) mod (S^7-1) and gcd=29: OK
+  GL_2(F_3) equivalences C2 -> C1 and C3 -> C1: OK
+  Row-combination certificates for K_{2,2,2,2} Orbits 1, 2, 3: ALL OK
+=== 4. Negative controls (every bad input MUST be rejected) ===
+  All 6 negative controls rejected for the right reasons: OK
+
+PROGRAM 1 (verify_all.py): ALL CHECKS PASSED.

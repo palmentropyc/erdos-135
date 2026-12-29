@@ -1,0 +1,11 @@
+=== A. Literal 2D Euclidean coordinate checks ===
+  Collinear Euclidean R^2 checks (n=4..14): ALL OK
+  Concyclic Euclidean R^2 checks (n=4..14): ALL OK
+  Literal Euclidean negative controls (equilateral + 4th, isosceles trapezoid): REJECTED AS EXPECTED
+=== B. Exhaustive triangle-packing & linear-system enumeration ===
+  Exact triangle packing numbers tp(K_4..K_7) = (1, 2, 4, 7): OK
+  Exhaustive STS(7) solver (24 bijections x 29 solutions): EXACTLY 2 classes {A_7^(1), A_7^(2)} (positive control OK)
+  Exhaustive K_(2,2,2,2) solver: 14256 total solutions, 2016 distinct-vertex (relaxed control), 0 valid (4,5)!
+  Group orbit checks: GL_3(F_2) on STS(7) -> [24]; GL_2(F_3) on K_(2,2,2,2) -> [3, 6, 24]: OK
+
+PROGRAM 2 (verify_independent.py): ALL CHECKS PASSED.
