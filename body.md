@@ -7,9 +7,9 @@ For a finite point set $A \subset \mathbb{R}^2$, let $D(A)$ be the number of dis
 $$\varphi_{\mathrm{line}}(n) = \min\{D(A) : |A| = n,\ A \text{ collinear }(4,5)\text{-set}\}, \qquad \varphi_{\mathrm{circ}}(n) = \min\{D(A) : |A| = n,\ A \text{ concyclic }(4,5)\text{-set}\}.$$
 
 ## Known
-- **Tao (2024, arXiv:2409.01343)** disproved Erdős's planar conjecture with planar $n$-point $(4,5)$-sets having $O(n^2/\sqrt{\log n})$ distinct distances, combining Dumitrescu's $8$-pattern analysis with a randomized Thiele–Dumitrescu algebraic construction.
-- **Bitmatico (`sfksqx`, verified 2026-12-28; Zenodo 25731423)** computed the exact small planar values $\varphi(5)=5, \varphi(6)=7, \varphi(7)=8, \varphi(8)=10$, uniqueness of the $7$-point planar extremizer, and planar upper bounds for $9 \le n \le 12$.
-- On a line (Erdős #757), Gyárfás–Lehel (1995) and Ma–Tang (2026, arXiv:2602.23282, Prop. 2.2, Lemmas 2.4–2.5) already proved the collinear structure in Theorem 1 (weak-Sidon, injective midpoints $m_H \le n-2$, linear 3-AP hypergraph), implying $\varphi_{\mathrm{line}}(n) \ge \binom{n}{2} - (n-2)$, without determining exact $\varphi_{\mathrm{line}}(n)$ or $\varphi_{\mathrm{circ}}(n)$.
+- **Tao (2024, arXiv:2409.01343)** disproved Erdős's planar conjecture with $n$-point $(4,5)$-sets having $O(n^2/\sqrt{\log n})$ distinct distances via Dumitrescu's patterns and a randomized Thiele–Dumitrescu construction.
+- **Bitmatico (`sfksqx`, verified 2026-12-28; Zenodo 25731423)** computed exact small planar values $\varphi(5..8) = 5, 7, 8, 10$, $n = 7$ planar uniqueness, and upper bounds for $9 \le n \le 12$.
+- On a line (Erdős #757), Gyárfás–Lehel (1995) and Ma–Tang (2026, arXiv:2602.23282, Prop. 2.2, Lemmas 2.4–2.5) proved the collinear structure in Theorem 1 (weak-Sidon, injective midpoints $m_H \le n-2$, linear 3-AP hypergraph), implying $\varphi_{\mathrm{line}}(n) \ge \binom{n}{2} - (n-2)$, without determining exact $\varphi_{\mathrm{line}}(n)$ or $\varphi_{\mathrm{circ}}(n)$.
 
 ## Result (all proved by hand)
 1. **Theorem 1 (Edge-Disjoint Isosceles Packing):** For every concyclic (or collinear) $(4,5)$-set $A$ of size $n \ge 4$ with $r = \binom{n}{2} - D(A)$: no two disjoint pairs share a distance; every repeated distance has multiplicity $2$ (forming an isosceles triple $T = \{a, v, b\}$ with apex $v$); distinct repeated distances have distinct apices ($r \le n$ on a circle, $r \le n - 2$ on a line); and the $r$ triangles $T_1, \dots, T_r$ are pairwise edge-disjoint in $K_n$ ($r \le \mathrm{tp}(K_n)$).
@@ -32,7 +32,7 @@ Repository: https://github.com/palmentropyc/erdos-135
 Run `sh run_all.sh` (pure Python 3 stdlib, < 2 s). It runs two independent verifiers (`verify_all.py`: exact `Fraction` + algebraic certificates; `verify_independent.py`: literal 2D Euclidean coordinates + exhaustive packing/group/linear solves over $\mathbb{Q}/\mathbb{Z}$), with positive and negative controls.
 
 ## What is not ours
-The original problem is due to Erdős; the planar disproof is due to Tao (2024); small planar values $\varphi(5..8)$ and $n \le 12$ bounds are due to Bitmatico (`sfksqx`); the collinear case of Theorem 1 (weak-Sidon, $m_H \le n - 2$, linear 3-AP hypergraph) is due to Gyárfás–Lehel (1995) and Ma–Tang (2026). Proofs, text, and code were written by Google Gemini in Antigravity at Daniel Seijo's request, verified with Python scripts, and not reviewed by a human mathematician.
+The original problem is due to Erdős; the planar disproof to Tao (2024); small planar values $\varphi(5..8)$ and $n \le 12$ bounds to Bitmatico (`sfksqx`); the collinear Theorem 1 structure (weak-Sidon, $m_H \le n - 2$, linear 3-AP hypergraph) to Gyárfás–Lehel (1995) and Ma–Tang (2026). Proofs, text, and code were written by Google Gemini in Antigravity at Daniel Seijo's request, verified with Python scripts, and not reviewed by a human mathematician.
 
 ## Status
 Complete hand-proved resolution of $\varphi_{\mathrm{line}}(n)$ and $\varphi_{\mathrm{circ}}(n)$ for all $n \ge 1$; general planar and convex-position asymptotics remain unaddressed here.
